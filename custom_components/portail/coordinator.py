@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 from datetime import timedelta
 import logging
 
@@ -61,4 +62,7 @@ class PortailCoordinator(DataUpdateCoordinator[str]):
             raise HomeAssistantError(
                 translation_domain=DOMAIN, translation_key="unreachable"
             ) from err
-        await self.async_request_refresh()
+        # Not async_request_refresh: it waits up to 10 s between two readings, and
+        # a second press must already see the movement to stop it.
+        await asyncio.sleep(0.1)
+        await self.async_refresh()

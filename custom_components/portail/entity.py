@@ -26,3 +26,7 @@ class PortailEntity(CoordinatorEntity[PortailCoordinator]):
             model="StamPLC K141",
             configuration_url=f"http://{entry.data[CONF_HOST]}/",
         )
+
+    async def async_update(self) -> None:
+        """Read the board now, when homeassistant.update_entity asks for it."""
+        await self.coordinator.async_refresh()
