@@ -1,0 +1,12 @@
+{
+  "entity": {
+    "button": {
+      "toggle": {
+        "default": "mdi:gate"
+      },
+      "left_leaf": {
+        "default": "mdi:gate-arrow-right"
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add the gate",
+        "description": "Without a photocell, only close the gate while you watch the passage.",
+        "data": {
+          "host": "Address",
+          "code": "Code"
+        },
+        "data_description": {
+          "host": "IP address of the board on the local network.",
+          "code": "PORTAIL_CODE chosen when the firmware was built."
+        }
+      },
+      "reconfigure": {
+        "title": "Change the gate",
+        "description": "Without a photocell, only close the gate while you watch the passage.",
+        "data": {
+          "host": "Address",
+          "code": "Code"
+        },
+        "data_description": {
+          "host": "IP address of the board on the local network.",
+          "code": "PORTAIL_CODE chosen when the firmware was built."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Code refused",
+        "description": "Without a photocell, only close the gate while you watch the passage.",
+        "data": {
+          "host": "Address",
+          "code": "Code"
+        },
+        "data_description": {
+          "host": "IP address of the board on the local network.",
+          "code": "PORTAIL_CODE chosen when the firmware was built."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "The board cannot be reached.",
+      "invalid_host": "Invalid address.",
+      "invalid_code": "Code refused. After five errors, wait one minute."
+    },
+    "abort": {
+      "reauth_successful": "Settings saved.",
+      "reconfigure_successful": "Settings saved."
+    }
+  },
+  "entity": {
+    "button": {
+      "toggle": {
+        "name": "Single button"
+      },
+      "left_leaf": {
+        "name": "Open left leaf"
+      }
+    }
+  },
+  "exceptions": {
+    "invalid_code": {
+      "message": "Code refused. After five errors, wait one minute."
+    },
+    "unreachable": {
+      "message": "The gate cannot be reached: order not confirmed."
+    },
+    "refused": {
+      "message": "Order refused by the gate: {reason}"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ajouter le portail",
+        "description": "Sans photocellule, fermer uniquement avec le passage en vue.",
+        "data": {
+          "host": "Adresse",
+          "code": "Code"
+        },
+        "data_description": {
+          "host": "Adresse IP de la carte sur le réseau local.",
+          "code": "Code PORTAIL_CODE choisi à la construction du firmware."
+        }
+      },
+      "reconfigure": {
+        "title": "Modifier le portail",
+        "description": "Sans photocellule, fermer uniquement avec le passage en vue.",
+        "data": {
+          "host": "Adresse",
+          "code": "Code"
+        },
+        "data_description": {
+          "host": "Adresse IP de la carte sur le réseau local.",
+          "code": "Code PORTAIL_CODE choisi à la construction du firmware."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Code refusé",
+        "description": "Sans photocellule, fermer uniquement avec le passage en vue.",
+        "data": {
+          "host": "Adresse",
+          "code": "Code"
+        },
+        "data_description": {
+          "host": "Adresse IP de la carte sur le réseau local.",
+          "code": "Code PORTAIL_CODE choisi à la construction du firmware."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Carte injoignable.",
+      "invalid_host": "Adresse invalide.",
+      "invalid_code": "Code refusé. Après cinq erreurs, attendre une minute."
+    },
+    "abort": {
+      "reauth_successful": "Réglages enregistrés.",
+      "reconfigure_successful": "Réglages enregistrés."
+    }
+  },
+  "entity": {
+    "button": {
+      "toggle": {
+        "name": "Bouton unique"
+      },
+      "left_leaf": {
+        "name": "Ouvrir le vantail gauche"
+      }
+    }
+  },
+  "exceptions": {
+    "invalid_code": {
+      "message": "Code refusé. Après cinq erreurs, attendre une minute."
+    },
+    "unreachable": {
+      "message": "Portail injoignable : ordre non confirmé."
+    },
+    "refused": {
+      "message": "Ordre refusé par le portail : {reason}"
+    }
+  }
+}
