@@ -6,8 +6,8 @@ Pilote un portail à deux vantaux commandé par un M5Stack StamPLC, par HTTP sur
 
 ## Installation
 
-1. HACS → menu ⋮ → Dépôts personnalisés → `https://github.com/dgageot/ha-portail`, type « Intégration ».
-2. Télécharger « Portail StamPLC », puis redémarrer Home Assistant.
+1. Paramètres → Marketplace → ⋮ → Dépôts personnalisés → `https://github.com/dgageot/ha-portail`, type « Intégration ». Avant Home Assistant 2026.11, passer par HACS.
+2. Installer « Portail StamPLC », puis redémarrer Home Assistant si demandé.
 3. Paramètres → Appareils et services → Ajouter → « Portail StamPLC ». Saisir l'adresse de la carte et son code.
 
 ## Entités
